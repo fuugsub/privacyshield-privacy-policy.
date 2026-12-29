@@ -5,7 +5,7 @@ this document at a public HTTPS URL before publishing on Google Play.**
 
 Effective date: 2026-12-29
 
-Developer: Privacyshield AI  
+Developer: PrivacyShield AI 
 Support email: privacyshieldy@gmail.com  
 App: PrivacyShield AI (`com.privacyshield.privacyshield_ai`)  
 Version covered: 1.0.8+8
