@@ -1,7 +1,8 @@
 # Privacy Policy — PrivacyShield AI
 
-Not legal advice. Fill in bracketed placeholders and host
-this document at a public HTTPS URL before publishing on Google Play.**
+Developer: PrivacyShield AI
+
+Support email: privacyshieldy@gmail.com
 
 Effective date: 2026-12-29
 
