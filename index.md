@@ -1,14 +1,11 @@
-# Privacy Policy — PrivacyShield AI
+Effective date: 2026-12-29
 
 Developer: PrivacyShield AI
 
 Support email: privacyshieldy@gmail.com
 
-Effective date: 2026-12-29
+App: PrivacyShield AI (com.privacyshield.privacyshield_ai)
 
-Developer: PrivacyShield AI 
-Support email: privacyshieldy@gmail.com  
-App: PrivacyShield AI (`com.privacyshield.privacyshield_ai`)  
 Version covered: 1.0.8+8
 
 ## Summary
