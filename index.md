@@ -1,6 +1,6 @@
 # Privacy Policy — PrivacyShield AI
 
-**Draft for review — not legal advice. Fill in bracketed placeholders and host
+Not legal advice. Fill in bracketed placeholders and host
 this document at a public HTTPS URL before publishing on Google Play.**
 
 Effective date: 2026-12-29
